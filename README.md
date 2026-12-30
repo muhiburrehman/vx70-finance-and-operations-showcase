@@ -43,3 +43,8 @@ React.js · Next.js · TypeScript · Node.js · SQL
 - Email: muhiburrehman5757@gmail.com
 - LinkedIn: https://www.linkedin.com/in/muhib-ur-rehman-6860a0458/
 - GitHub: https://github.com/muhiburrehman
+
+
+## Live demo
+
+[Open the live demo](https://muhiburrehman.github.io/vx70-finance-demo/)
